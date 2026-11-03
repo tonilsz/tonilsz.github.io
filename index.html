@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portofolio & Currículum online of Toni López">
-    <meta name="author" content="Toni López">
+    <meta name="description" content="Portfolio of Toni López Sánchez, Senior Programmer — C++, real-time graphics, cross-platform">
+    <meta name="author" content="Toni López Sánchez — Senior Programmer">
 
     <title>Toni López</title>
     <!-- Bootstrap core CSS -->
@@ -20,7 +20,8 @@
         <div class="vert-text">
             <!--<img class="img-rounded" alt="Company Logo" src="./img/toni.png" height="323" width="500"/>-->
             <h1><b><em>I'm Toni López</em></b></h1>
-            <h2>Welcome to my world!</h2>
+            <h3>Senior Programmer — C++ · Real-time graphics · Cross-platform</h2>
+            <h2>Welcome to my world!</h3>
             <br>
             <ul class="list-inline">
                 <li><a href="https://es.linkedin.com/in/tonils"><i class="fa fa-linkedin-square fa-3x"></i></a></li>
@@ -77,10 +78,8 @@
             <div class="row">
                 <div class="col-md-8 col-md-offset-2 text-center">
                     <h2>About me</h2>
-
-                    <p class="lead">I am Toni López Sánchez, a programmer with over 10 years of experience in software development, specializing in video games and computer graphics. I have worked on titles such as Age of Empires IV and Returnal, as well as innovative projects in augmented and virtual reality.</p>
-                    <p class="lead">My passion for programming drives me to explore advanced technologies like procedural generation and custom engines. I am always seeking new challenges where I can apply my skills and contribute significantly to the creation of unique experiences.</p>
-
+                    <p class="lead">Senior Programmer with 10+ years building real-time software in C++, focused on computer graphics, performance, and cross-platform delivery. I have worked on AAA titles including Returnal (PC) and Age of Empires IV (Xbox) at Climax Studios, contributing to UI, gameplay, and performance. Before that, I reverse-engineered and ported an iOS AR application to Android without source access, rebuilding it in C++/NDK with a custom OpenGL layer. I have delivered on Windows, Xbox, PlayStation, Android, and VR, across domains from AAA games to professional AR tools and banking systems.</p>
+					<p class="lead">I am looking for senior C++ roles in real-time graphics, simulation, or systems programming — remote from Spain or based in Spain.</p>
                     <a href="./utils/CV_ALS.pdf" class="btn btn-top fa-2x">
                         <i class="fa fa-download"></i>
                         CV
@@ -98,9 +97,9 @@
                     <h2>Portfolio</h2>
                     <h3>
                         <span class="filter label label-default" data-filter="all">All</span>
-                        <span class="filter label label-default" data-filter="bw">PC</span>
-                        <span class="filter label label-default" data-filter="nature">Mobility</span>
-                        <span class="filter label label-default" data-filter="portraits">Games</span>
+                        <span class="filter label label-default" data-filter="pc">PC</span>
+                        <span class="filter label label-default" data-filter="mobility">Mobility</span>
+                        <span class="filter label label-default" data-filter="games">Games</span>
                     </h3>
                     <hr>
                 </div>
@@ -111,112 +110,127 @@
                 <div class="gallery">
 
                     <ul id="Grid" class="gcontainer">
-                        <li class="col-md-4 col-sm-4 col-xs-12 mix portraits" data-cat="graphics" style="display: inline-block;  opacity: 1;">
-                            <a data-toggle="modal" data-target="#aoeiv" class="mix-cover">
-                                <img class="horizontal" src="img/Miniatures/aoeiv.png" alt="placeholder">
-                                <span class="overlay"><span class="valign"></span><span class="title">Age of Empires IV</span></span>
-                            </a>
-                        </li>
 
-                        <li class="col-md-4 col-sm-4 col-xs-12 mix portraits" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix games" data-cat="graphics" style="display: inline-block;  opacity: 1;">
                             <a data-toggle="modal" data-target="#returnal" class="mix-cover">
-                                <img class="horizontal" src="img/Miniatures/returnal.png" alt="placeholder">
+                                <img class="horizontal" src="img/Miniatures/returnal.png" alt="Returnal PC">
                                 <span class="overlay"><span class="valign"></span><span class="title">Returnal PC</span></span>
                             </a>
                         </li>
-
-                        <li class="col-md-4 col-sm-4 col-xs-12 mix portraits" data-cat="graphics" style="display: inline-block;  opacity: 1;">
-                            <a data-toggle="modal" data-target="#drop" class="mix-cover">
-                                <img class="horizontal" src="img/Miniatures/m_drop.png" alt="placeholder">
-                                <span class="overlay"><span class="valign"></span><span class="title">Drop</span></span>
+						
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix games" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                            <a data-toggle="modal" data-target="#aoeiv" class="mix-cover">
+                                <img class="horizontal" src="img/Miniatures/aoeiv.png" alt="Age of Empires IV (XBOX)">
+                                <span class="overlay"><span class="valign"></span><span class="title">Age of Empires IV (XBOX)</span></span>
+                            </a>
+                        </li>
+						
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix games" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                            <a data-toggle="modal" data-target="#aoeivlive" class="mix-cover">
+                                <img class="horizontal" src="img/Miniatures/aoeiv.png" alt="Age of Empires IV – Live Content & DLC">
+                                <span class="overlay"><span class="valign"></span><span class="title">Age of Empires IV – Live Content & DLC</span></span>
                             </a>
                         </li>
 
-                        <li class="col-md-4 col-sm-4 col-xs-12 mix portraits nature" data-cat="graphics" style="display: inline-block;  opacity: 1;">
-                            <a data-toggle="modal" data-target="#chickencatcher" class="mix-cover">
-                                <img class="horizontal" src="img/Miniatures/m_chickencatcher.png" alt="placeholder">
-                                <span class="overlay"><span class="valign"></span><span class="title">Chicken Catcher VR</span></span>
-                            </a>
-                        </li>
-
-                        <li class="col-md-4 col-sm-4 col-xs-12 mix bw" data-cat="graphics" style="display: inline-block;  opacity: 1;">
-                            <a data-toggle="modal" data-target="#memoryallocator" class="mix-cover">
-                                <img class="horizontal" src="img/Miniatures/m_memory.png" alt="placeholder">
-                                <span class="overlay"><span class="valign"></span><span class="title">Memory allocator</span></span>
-                            </a>
-                        </li>
-
-                        <li class="col-md-4 col-sm-4 col-xs-12 mix portraits" data-cat="graphics" style="display: inline-block;  opacity: 1;">
-                            <a data-toggle="modal" data-target="#spyhunter" class="mix-cover">
-                                <img class="horizontal" src="img/Miniatures/m_spyhunter.png" alt="placeholder">
-                                <span class="overlay"><span class="valign"></span><span class="title">Spy Hunter Tribute</span></span>
-                            </a>
-                        </li>
-
-                        <li class="col-md-4 col-sm-4 col-xs-12 mix portraits" data-cat="graphics" style="display: inline-block;  opacity: 1;">
-                            <a data-toggle="modal" data-target="#streetfighter" class="mix-cover">
-                                <img class="horizontal" src="img/Miniatures/m_streetfigther.png" alt="placeholder">
-                                <span class="overlay"><span class="valign"></span><span class="title">Street Fighter Scenes</span></span>
-                            </a>
-                        </li>
-
-                        <li class="col-md-4 col-sm-4 col-xs-12 mix bw nature" data-cat="graphics" style="display: inline-block;  opacity: 1;">
-                            <a data-toggle="modal" data-target="#benjamin" class="mix-cover">
-                                <img class="horizontal" src="img/Miniatures/benjamin.png" alt="Color Portfolio">
-                                <span class="overlay"><span class="valign"></span><span class="title">Color Portfolio</span></span>
-                            </a>
-                        </li>
-
-                        <li class="col-md-4 col-sm-4 col-xs-12 mix bw nature" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix pc mobility" data-cat="graphics" style="display: inline-block;  opacity: 1;">
                             <a data-toggle="modal" data-target="#spectrum" class="mix-cover">
-                                <img class="horizontal" src="img/Miniatures/SPECTRUM_mobile.png" alt="SPECTRUM_mobile">
-                                <span class="overlay"><span class="valign"></span><span class="title">SPECTRUM_mobile</span></span>
+                                <img class="horizontal" src="img/Miniatures/SPECTRUM_mobile.png" alt="SPECTRUM_mobile (core AR app)">
+                                <span class="overlay"><span class="valign"></span><span class="title">SPECTRUM_mobile (core AR app)</span></span>
                             </a>
                         </li>
 
-                        <li class="col-md-4 col-sm-4 col-xs-12 mix bw nature" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix pc mobility" data-cat="graphics" style="display: inline-block;  opacity: 1;">
                             <a data-toggle="modal" data-target="#alpina" class="mix-cover">
                                 <img class="horizontal" src="img/Miniatures/ALPINA_mobile.png" alt="Alpina Wanddesigner">
                                 <span class="overlay"><span class="valign"></span><span class="title">Alpina Wanddesigner</span></span>
                             </a>
                         </li>
 
-                        <li class="col-md-4 col-sm-4 col-xs-12 mix bw nature" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix pc mobility" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                            <a data-toggle="modal" data-target="#benjamin" class="mix-cover">
+                                <img class="horizontal" src="img/Miniatures/benjamin.png" alt="Benjamin Moore Color Portfolio">
+                                <span class="overlay"><span class="valign"></span><span class="title">Benjamin Moore Color Portfolio</span></span>
+                            </a>
+                        </li>
+
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix pc mobility" data-cat="graphics" style="display: inline-block;  opacity: 1;">
                             <a data-toggle="modal" data-target="#materialofloor" class="mix-cover">
                                 <img class="horizontal" src="img/Miniatures/materialofloor.png" alt="Materialo AR floor">
                                 <span class="overlay"><span class="valign"></span><span class="title">Materialo AR floor</span></span>
                             </a>
                         </li>
 
-                        <li class="col-md-4 col-sm-4 col-xs-12 mix nature" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix pc" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                            <a data-toggle="modal" data-target="#customengine" class="mix-cover">
+                                <img class="horizontal" src="img/Miniatures/custom_engine.png" alt="Custom engine">
+                                <span class="overlay"><span class="valign"></span><span class="title">Custom engine</span></span>
+                            </a>
+                        </li>
+
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix pc" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                            <a data-toggle="modal" data-target="#memoryallocator" class="mix-cover">
+                                <img class="horizontal" src="img/Miniatures/m_memory.png" alt="Memory allocator">
+                                <span class="overlay"><span class="valign"></span><span class="title">Memory allocator</span></span>
+                            </a>
+                        </li>
+
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix games" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                            <a data-toggle="modal" data-target="#drop" class="mix-cover">
+                                <img class="horizontal" src="img/Miniatures/m_drop.png" alt="Drop">
+                                <span class="overlay"><span class="valign"></span><span class="title">Drop</span></span>
+                            </a>
+                        </li>
+
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix games mobility" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                            <a data-toggle="modal" data-target="#chickencatcher" class="mix-cover">
+                                <img class="horizontal" src="img/Miniatures/m_chickencatcher.png" alt="Chicken Catcher VR">
+                                <span class="overlay"><span class="valign"></span><span class="title">Chicken Catcher VR</span></span>
+                            </a>
+                        </li>
+
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix games" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                            <a data-toggle="modal" data-target="#spyhunter" class="mix-cover">
+                                <img class="horizontal" src="img/Miniatures/m_spyhunter.png" alt="Spy Hunter Tribute">
+                                <span class="overlay"><span class="valign"></span><span class="title">Spy Hunter Tribute</span></span>
+                            </a>
+                        </li>
+
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix games" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                            <a data-toggle="modal" data-target="#streetfighter" class="mix-cover">
+                                <img class="horizontal" src="img/Miniatures/m_streetfigther.png" alt="Street Fighter Scenes">
+                                <span class="overlay"><span class="valign"></span><span class="title">Street Fighter Scenes</span></span>
+                            </a>
+                        </li>
+
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix mobility" data-cat="graphics" style="display: inline-block;  opacity: 1;">
                             <a data-toggle="modal" data-target="#recetariumapp" class="mix-cover">
-                                <img class="horizontal" src="img/Miniatures/m_recetarium_app.png" alt="placeholder">
+                                <img class="horizontal" src="img/Miniatures/m_recetarium_app.png" alt="Recetarium App">
                                 <span class="overlay"><span class="valign"></span><span class="title">Recetarium App</span></span>
                             </a>
                         </li>
 
-                        <li class="col-md-4 col-sm-4 col-xs-12 mix nature" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix mobility" data-cat="graphics" style="display: inline-block;  opacity: 1;">
                             <a data-toggle="modal" data-target="#recetariumweb" class="mix-cover">
-                                <img class="horizontal" src="img/Miniatures/m_recetarium_web.png" alt="placeholder">
+                                <img class="horizontal" src="img/Miniatures/m_recetarium_web.png" alt="Recetarium Web">
                                 <span class="overlay"><span class="valign"></span><span class="title">Recetarium Web</span></span>
                             </a>
                         </li>
 
-                        <li class="col-md-4 col-sm-4 col-xs-12 mix bw" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix pc" data-cat="graphics" style="display: inline-block;  opacity: 1;">
                             <a data-toggle="modal" data-target="#easydraw" class="mix-cover">
                                 <img class="horizontal" src="img/Miniatures/m_EasyDraw.png" alt="EasyDraw">
                                 <span class="overlay"><span class="valign"></span><span class="title">EasyDraw</span></span>
                             </a>
                         </li>
 
-                        <li class="col-md-4 col-sm-4 col-xs-12 mix bw portraits" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix pc games" data-cat="graphics" style="display: inline-block;  opacity: 1;">
                             <a data-toggle="modal" data-target="#sudoku" class="mix-cover">
                                 <img class="horizontal" src="img/Miniatures/m_sudoku.png" alt="Su-Doku">
                                 <span class="overlay"><span class="valign"></span><span class="title">Su-Doku</span></span>
                             </a>
                         </li>
 
-                        <li class="col-md-4 col-sm-4 col-xs-12 mix bw portraits" data-cat="graphics" style="display: inline-block;  opacity: 1;">
+                        <li class="col-md-4 col-sm-4 col-xs-12 mix pc games" data-cat="graphics" style="display: inline-block;  opacity: 1;">
                             <a data-toggle="modal" data-target="#cheesmadness" class="mix-cover">
                                 <img class="horizontal" src="img/Miniatures/m_chess.png" alt="CheesMadness">
                                 <span class="overlay"><span class="valign"></span><span class="title">CheesMadness</span></span>
@@ -234,7 +248,7 @@
                                 </div>
                                 <div class="modal-body">
                                     <center><img class="thumbnail" alt="EasyDraw" src="img/Popups/screen_easyd.JPG" /></center>
-                                    <p>EasyDraw is my simple drawing tool. it can create, save and retrieve designs we do with this application. The interface is comfortable and friendly. Furthermore, EasyDraw has a command console with which you can make your creations with the keyboard, without using the mouse. EasyDraw is also a tool that uses parameterization of objects, to which we can apply symmetries, rotations or scale them. Designed entirely in Visual Basic.</p>
+                                    <p>Simple CAD drawing tool in Visual Basic. Create, save, and retrieve designs; command console for keyboard use; parameterized objects with symmetries, rotations, and scaling.</p>
                                     <p> <a href="./utils/ed_install.rar">Download EasyDraw</a></p>
                                 </div>
                             </div><!-- /.modal-content -->
@@ -250,7 +264,7 @@
                                 </div>
                                 <div class="modal-body">
                                     <center><img class="thumbnail" alt="CheesMadness" src="img/Popups/screen_cheesm.JPG" align="middle" /></center>
-                                    <p>CheesMadnes is a chess game designed for two players. As long as you use the mouse, the other can use the keyboard. This app shows the departure time, we corrected the erroneous movements and warn us when checkmate is made. On the other hand also allows us to save the game at all times. Designed entirely in Visual Basic.</p>
+                                    <p>Two-player chess game in Visual Basic. One player uses mouse, the other keyboard. Shows move times, validates moves, and allows saving.</p>
                                     <p> <a href="./utils/cm_install.rar">Download CheesMadness</a></p>
                                 </div>
                             </div><!-- /.modal-content -->
@@ -266,7 +280,7 @@
                                 </div>
                                 <div class="modal-body">
                                     <center><img class="thumbnail" alt="Su-Doku" src="img/Popups/screen_sudoku.JPG" /></center>
-                                    <p>Su-Doku, our game Sudoku with different levels of difficulty (Easy-Medium-Hard). The game incorporates a random Sudokus to be solved. We may check at any time if we have provided an incorrect number and if we can not solve the game will take care of us. We can play Su-Doku both the mouse and the keyboard. Designed entirely in Visual Basic.</p>
+                                    <p>Sudoku game with easy/medium/hard difficulties, random puzzles, error checking, and both mouse and keyboard controls. Built in Visual Basic.</p>
                                     <p> <a href="./utils/gs_install.rar">Download Su-Doku</a></p>
                                 </div>
                             </div><!-- /.modal-content -->
@@ -282,7 +296,7 @@
                                 </div>
                                 <div class="modal-body">
                                     <center><img class="thumbnail" alt="Recetarium App" src="img/Popups/screen_rapp.JPG" /></center>
-                                    <p>The Android application to share Recetarium ideal, easy to use and rather simple recipes. Here we can upload your recipes and share them with everyone. It also has methods to send notifications through recipes and to evaluate them. Perfect if you want to publicize your skills culinarias.Desarrollada Android in xml and Java with MVC architecture that interacts with a MySQL DB</p>
+                                    <p>Android application to share recipes. Users can upload, share, and rate recipes. Built with Java and XML, MVC architecture, interacting with a MySQL database.</p>
                                     <p> <a href="https://play.google.com/store/apps/details?id=com.softiberia.recetarium&hl=es">Download Recetarium</a><br /></p>
                                     <p> <a href="https://play.google.com/store/apps/details?id=com.softiberia.recetariumfree&hl=es">Download Recetarium Free</a><br /></p>
                                 </div>
@@ -299,7 +313,7 @@
                                 </div>
                                 <div class="modal-body">
                                     <center><img class="thumbnail" alt="Recetarium Web" src="img/Popups/screen_rweb.JPG" /></center>
-                                    <p>The web application to store ideal, easy to use and rather simple recipes. Here we can upload your recipes and share them with everyone. Suitable for those who do not have Android device. Perfect if you want to give out your culinary skills. Developed in html and php with MVC architecture that interacts with a MySQL DB.</p>
+                                    <p>Web application to store and share recipes, suitable for non-Android users. Built with HTML, PHP, MVC architecture, and MySQL.</p>
                                     <p> <a href="http://www.tonils.com/recetarium">Visit it</a></p>
                                 </div>
                             </div><!-- /.modal-content -->
@@ -315,7 +329,7 @@
                                 </div>
                                 <div class="modal-body">
                                     <center><img class="thumbnail" alt="Spy Hunter Tribute" src="img/Popups/spy_hunter_scr.png" /></center>
-                                    <p>My first full playable demo made with C ++ using the SDL library. It is the legendary arcade game "Spy Hunter". I tried to be as faithful to the original model, relatively speaking, because the original game is controlled with a steering wheel and pedal. Still I hope you enjoy it.</p>
+                                    <p>My first full playable demo in C++ with SDL. A tribute to the classic arcade game Spy Hunter. Faithful to the original as much as possible with keyboard controls.</p>
                                     <p> <a href="https://www.youtube.com/watch?v=u8DmPN3KR7A&t=10s">Gameplay</a><br /></p>
                                     <p> <a href="https://github.com/tonilsz/SpyHunter-Tribute/releases/download/1.0/SpyHunter-Toni.zip">Download it</a></p>
                                 </div>
@@ -332,7 +346,7 @@
                                 </div>
                                 <div class="modal-body">
                                     <center><img class="thumbnail" alt="Street Fighter Scenes" src="img/Popups/SF-scene.png" align="center" /></center>
-                                    <p>In this demo of "Street Fighter" made in SDL, we can see a couple of scenarios and interact with a car at the scene of Honda, this is my first demo in C ++ with SDL. This is a guided practice of the master I'm studying.</p>
+                                    <p>A demo made in SDL, showing a couple of scenarios and interaction with a car in Honda's stage. My first C++ demo with SDL, part of my master's coursework.</p>
                                     <p> <a href="./utils/sf_scenes.rar">Test it</a></p>
                                 </div>
                             </div><!-- /.modal-content -->
@@ -348,11 +362,8 @@
                                 </div>
                                 <div class="modal-body">
                                     <center><img class="thumbnail" alt="Chicken Catcher VR" src="img/Popups/ccvr.png" align="center" /></center>
-                                    <p>
-                                        This entertaining game for virtual reality on Android, is developed with Unity and available on Google Play.
-                                        All assets and code has been designed by me an exception of sprites and music.
-                                        Nominated for the "Please try again" award at Indie Burger Developer
-                                    </p><p> <a href="https://www.youtube.com/watch?v=MeexBYo4-Qs&feature=emb_logo">Chicken Catcher VR </a><br /></p>
+                                    <p>VR game for Android, built solo in Unity3D and Maya in approximately one month. Nominated for the "Please Try Again" award at Indie Burger Developer. Available on Google Play.</p>
+									<p> <a href="https://www.youtube.com/watch?v=MeexBYo4-Qs&feature=emb_logo">Chicken Catcher VR </a><br /></p>
                                     <p> <a href="http://www.burgerdeveloper.com/project/chicken-catcher-vr/">Burguer Developer</a><br /></p>
                                 </div>
                             </div><!-- /.modal-content -->
@@ -368,9 +379,25 @@
                                 </div>
                                 <div class="modal-body">
                                     <center><img class="thumbnail" alt="Drop" src="img/Popups/drop.jpg" align="center" /></center>
-                                    <p>It is a platform puzzle game that I am developing at Maturuturu Studios. In it you will have to help a lost drop of water on your way to reach the sea.</p>
+                                    <p>Platform-puzzle game co-developed at Maturuturu Studios. Programmer and lead producer: implemented player controller and shaders in Unity3D, managed team, milestones, and publisher pitches.</p>
                                     <p> <a href="http://maturuturustudios.com/drop">Drop, Maturuturu Studios</a><br /></p>
                                     <p> <a href="https://github.com/MaturuturuStudios/Drop/releases">Drop, Release</a><br /></p>
+                                </div>
+                            </div><!-- /.modal-content -->
+                        </div><!-- /.modal-dialog -->
+                    </div><!-- /.modal -->
+
+                    <div class="modal fade" id="customengine" tabindex="-1" role="dialog" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+                                    <h4 class="modal-title text-center">Custom engine</h4>
+                                </div>
+                                <div class="modal-body">
+                                    <center><img class="thumbnail" alt="Drop" src="img/Popups/custom_engine.jpg" align="center" /></center>
+                                    <p>Custom game engine built in C++ with SDL2 and OpenGL. Currently in early stages: game loop, basic input and sound, ImGui-based menu, and a simple ECS. Currently reworking landscape generation. A sandbox for low-level systems and rendering experiments.</p>
+                                    <!-- private repo <p> <a href="http://">Drop, Maturuturu Studios</a><br /></p>-->
                                 </div>
                             </div><!-- /.modal-content -->
                         </div><!-- /.modal-dialog -->
@@ -385,7 +412,7 @@
                                 </div>
                                 <div class="modal-body">
                                     <center><img class="thumbnail" alt="Chicken Catcher VRe" src="img/Popups/screen_memory.png" align="center" /></center>
-                                    <p>This is not a game nor an application is a simple memory allocator made in C.</p>
+                                    <p>A simple custom memory allocator written in C, built as a learning exercise to understand low-level memory management: allocation strategies, alignment, and fragmentation. Older project from early systems programming practice.</p>
                                     <p> <a href="https://github.com/tonilsz/MemoryAllocator">Take a look on Github</a><br /></p>
                                 </div>
                             </div><!-- /.modal-content -->
@@ -397,11 +424,17 @@
                             <div class="modal-content">
                                 <div class="modal-header">
                                     <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
-                                    <h4 class="modal-title text-center">SPECTRUM_mobile</h4>
+                                    <h4 class="modal-title text-center">SPECTRUM_mobile (core AR app)</h4>
                                 </div>
                                 <div class="modal-body">
                                     <center><img class="thumbnail" alt="SPECTRUM_mobile" src="img/Popups/SPECTRUM_mobile.png" align="center" /></center>
-                                    <p>With SPECTRUM, you can customize your dream - at home - and create a unique concept for your living spaces in just a matter of few steps. Digital colour design will be cool, easy and fast with it.</p>
+                                    <p>Core AR colour visualisation application for Caparol.</p>
+									<p>Sole developer on the Android port of an iOS AR wall-painting app, delivered without source access.</p>
+									<p>Reverse-engineered iOS behaviour and rebuilt for Android using C++/NDK and a custom OpenGL layer.</p>
+									<p>Scrapped existing all-OpenGL implementation due to usability issues; rebuilt with layered architecture.</p>
+									<p>Implemented wall-recolouring pipeline: touch-point detection, flood-fill region selection, blended recolouring.</p>
+									<p>Optimised video pipeline to sustain 60 FPS on mid-range Android devices.</p>
+									<p>Modular architecture enabled creation of client-specific forks.</p>
                                     <p> <a href="https://play.google.com/store/apps/details?id=com.caparol.spectrummobile&hl=en_US&pli=1">Download in Play Store</a><br /></p>
                                 </div>
                             </div><!-- /.modal-content -->
@@ -417,7 +450,7 @@
                                 </div>
                                 <div class="modal-body">
                                     <center><img class="thumbnail" alt="Alpina Wanddesigner" src="img/Popups/ALPINA_mobile.png" align="center" /></center>
-                                    <p>Find the right color to design your interior with the Alpina wall designer!</p>
+                                    <p>Fork of the SPECTRUM AR colour visualisation app, tailored for Alpina's wall designer. Built on the same modular codebase.</p>
                                     <p> <a href="https://play.google.com/store/apps/details?id=de.alpina.wanddesigner&hl=en_IE">Download in Play Store</a><br /></p>
                                 </div>
                             </div><!-- /.modal-content -->
@@ -433,7 +466,7 @@
                                 </div>
                                 <div class="modal-body">
                                     <center><img class="thumbnail" alt="Color Portfolio" src="img/Popups/benjamin.png" align="center" /></center>
-                                    <p>Apply paint color to photos of your space, access fan decks, match favorite hues to Benjamin Moore colors and more with the Benjamin Moore Color Portfolio® app.</p>
+                                    <p>Fork of the SPECTRUM AR colour visualisation app, customised for Benjamin Moore's Color Portfolio. Built on the same modular codebase.</p>
                                     <p> <a href="https://www.benjaminmoore.com/en-us/color-portfolio-paint-matching-app">Benjamin moore web</a><br /></p>
                                     <p> <a href="https://play.google.com/store/apps/details?id=com.benjaminmoore.colorportfolio&hl=en_US">Download in Play Store</a><br /></p>
                                 </div>
@@ -450,7 +483,9 @@
                                 </div>
                                 <div class="modal-body">
                                     <center><img class="thumbnail" alt="Returnal" src="img/Popups/returnal.png" align="center" /></center>
-                                    <p>BREAK THE CYCLE Fight to survive as this award-winning third-person shooter brings Selene’s story to PC. Take on roguelike challenges. Engage enemies in bullet hell-fuelled clashes. Share your journey through Returnal™ with another player.</p>
+                                    <p>PC port of Housemarque's roguelike shooter, developed at Climax Studios.</p>
+									<p>Role: Senior Programmer in the UI/gameplay team.</p>
+									<p>Contributed to the PC port, focusing on UI and gameplay systems. Worked within a cross-functional team to deliver a high-quality PC experience.</p>
                                     <p> <a href="https://store.steampowered.com/app/1649240/Returnal/">Steam</a><br /></p>
                                     <p> <a href="https://youtu.be/OKZV00Esu54">Trailer</a><br /></p>
                                 </div>
@@ -466,8 +501,29 @@
                                     <h4 class="modal-title text-center">Age of Empires IV</h4>
                                 </div>
                                 <div class="modal-body">
-                                    <center><img class="thumbnail" alt="Age of Empires IV" src="img/Popups/ageofempires4.jpg" align="center" /></center>
-                                    <p>Celebrating its first year of delighting millions of global players, the award-winning and best-selling strategy franchise continues with Age of Empires IV: Anniversary Edition, putting you at the center of even more epic historical battles that shaped the world.</p>
+                                    <center><img class="thumbnail" alt="Age of Empires IV (XBOX)" src="img/Popups/ageofempires4.jpg" align="center" /></center>
+                                    <p>Xbox port of Relic's RTS, developed at Climax Studios.</p>
+									<p>Role: Senior Programmer in the UI/UX/gameplay team.</p>
+									<p>Contributed to the Xbox port, adapting UI and gameplay systems for console.</p>
+                                    <p> <a href="https://store.steampowered.com/app/1466860/Age_of_Empires_IV_Anniversary_Edition/">Steam</a><br /></p>
+                                    <p> <a href="https://youtu.be/yn4hP2eL0K8?si=d8NmZqYgI6KS7Hxc">Trailer</a><br /></p>
+                                </div>
+                            </div><!-- /.modal-content -->
+                        </div><!-- /.modal-dialog -->
+                    </div><!-- /.modal -->
+
+                    <div class="modal fade" id="aoeivlive" tabindex="-1" role="dialog" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+                                    <h4 class="modal-title text-center">Age of Empires IV</h4>
+                                </div>
+                                <div class="modal-body">
+                                    <center><img class="thumbnail" alt="Age of Empires IV – Live Content & DLC" src="img/Popups/ageofempires4.jpg" align="center" /></center>
+                                    <p>Live content and DLC support for the Age of Empires franchise at Climax Studios.</p>
+									<p>Role: Senior Programmer.</p>
+									<p>Implemented new in-game modes and seasonal events, and delivered QoL improvements to UI and playability. Worked across multiple platforms including Xbox, PC, PS5, and Steam Deck.</p>
                                     <p> <a href="https://store.steampowered.com/app/1466860/Age_of_Empires_IV_Anniversary_Edition/">Steam</a><br /></p>
                                     <p> <a href="https://youtu.be/yn4hP2eL0K8?si=d8NmZqYgI6KS7Hxc">Trailer</a><br /></p>
                                 </div>
@@ -485,6 +541,11 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-4 col-md-offset-4 text-center">
+					<h2>Get in touch</h2>
+					<hr>
+					<h4>Open to senior C++ roles — remote (EU) or Spain-based. UK ILR holder (no sponsorship required).</h4>
+					<p><a href="mailto:alopezs1987@gmail.com">alopezs1987@gmail.com</a></p>
+					<p><a href="https://www.linkedin.com/in/tonils">LinkedIn</a> · <a href="https://github.com/tonilsz">GitHub</a></p>
                     <h2>Stay Tuned!</h2>
                     <hr>
                     <h4>I’m working on new content to showcase my private projects, including blogs and behind-the-scenes videos. Check back soon for updates!</h4>
@@ -544,7 +605,7 @@
             <div class="row">
                 <div class="col-md-6 col-md-offset-3 text-center">
                     <h2>Thanks</h2>
-                    <em>Copyright &copy; Toni López 2014-2020</em>
+                    <em>Copyright &copy; Toni López 2014-2026</em>
                     <h4>alopezs1987@gmail.com</h4>
                 </div>
             </div>
